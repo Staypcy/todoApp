@@ -1,0 +1,7 @@
+.qtcreator/
+*.user
+*.user*
+*.creator.user*
+build*/
+*-build/
+CMakeLists.txt.user
